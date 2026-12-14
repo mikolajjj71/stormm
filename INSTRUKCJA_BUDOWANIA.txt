@@ -1,0 +1,22 @@
+====================================================
+   STORM CLIENT (Minecraft 1.21.10 - Fabric)
+====================================================
+
+Ten folder zawiera kompletny kod źródłowy moda STORM CLIENT
+z Twoim logo (już wyciętym bez czarnego tła i dopasowanym).
+
+JAK ZBUDOWAĆ GOTOWY PLIK .JAR (W 2 MINUTY):
+1. Zainstaluj JDK 21 (np. Adoptium Temurin 21).
+2. Otwórz ten folder w IntelliJ IDEA (File -> Open -> wybierz ten folder)
+   lub otwórz terminal/CMD w tym folderze.
+3. Wpisz w terminalu:
+      gradle build
+   (lub w IntelliJ kliknij po prawej zakładkę Gradle -> Tasks -> build -> build).
+4. Gotowy plik moda pojawi się w folderze:
+      build/libs/storm-client-1.0.0.jar
+5. Wrzuć plik storm-client-1.0.0.jar oraz Fabric API 1.21.10
+   do folderu .minecraft/mods i uruchom Fabric 1.21.10!
+
+STEROWANIE W GRZE:
+- PRAWY SHIFT (Right Shift) -> Otwiera fioletowe menu modułów STORM CLIENT
+- ESC -> Fioletowy ekran pauzy z przyciskami STORM MENU oraz EDYTUJ HUD

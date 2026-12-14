@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "pl.stormclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TitleScreenMixin",
+    "GameMenuScreenMixin",
+    "InGameHudMixin",
+    "MouseMixin",
+    "LightmapTextureManagerMixin",
+    "WorldRendererFpsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

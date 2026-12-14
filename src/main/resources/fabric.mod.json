@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "stormclient",
+  "version": "${version}",
+  "name": "STORM CLIENT",
+  "description": "Fioletowy klient PvP/QoL do Minecraft 1.21.10 w stylu Dawn Client z własnym menu głównym, fioletowym menu ESC, ClickGUI pod Right Shift oraz edytorem HUD.",
+  "authors": [
+    "STORM CLIENT"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/stormclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.stormclient.StormClient"
+    ]
+  },
+  "mixins": [
+    "stormclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
